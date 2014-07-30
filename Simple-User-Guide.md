@@ -1,6 +1,3 @@
-Simple User Guide
------------------
-
 The next is a quite (for the moment) incomplete guide for the Simple Locale Switcher (SLS from now on) extension. It's being written expecting that it can be useful to novice and technical users alike.
 
 
