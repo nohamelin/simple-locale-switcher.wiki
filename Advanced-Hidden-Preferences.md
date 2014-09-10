@@ -1,4 +1,4 @@
-The following preferences aren't exposed thought the regular UI or the preferences window of the extension; they can be useful to a few advanced users.
+The following preferences aren't exposed thought the regular UI or the preferences window of Simple Locale Switcher (SLS from now on); they can be useful to a few advanced users.
 
 The format given here for the preferences is the one necessary for adding them to a personal [`user.js`](http://kb.mozillazine.org/User.js_file) file.
 
@@ -19,7 +19,11 @@ provider
 ```JavaScript
 user_pref("extensions.simplels.provider", "global");
 ```
-The name of the internal package from which the list of available locales is obtained. This value can be changed to any chrome package [registered as a locale provider](https://developer.mozilla.org/docs/Chrome_Registration) via a manifest file. Packages unknown for the application, or packages without locales associated to them will be ignored.
+The name of the internal package from which the list of available locales is obtained. This value can be changed to any other chrome package [registered as a locale provider](https://developer.mozilla.org/docs/Chrome_Registration) via a manifest file. For example, the value **simplels** lets you to switch between all the languages to which SLS is translated:
+
+![Having a custom provider] (images/toolbar-button-custom-provider.png)
+
+Packages unknown for the application, or packages without locales associated to them will be ignored.
 
 Note that the *User Interface Language* window always will pick up the list of available locales from the default global provider, leaving, for the moment, only to the toolbar button respecting it.
 
