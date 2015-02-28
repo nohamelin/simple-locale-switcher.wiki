@@ -1,16 +1,23 @@
-The following preferences aren't exposed thought the regular UI or the preferences window of Simple Locale Switcher (SLS from now on); they can be useful to a few advanced users.
+The following preferences aren't exposed thought the regular UI or the preferences window of Simple Locale Switcher (SLS from now on); they can be useful for a few specific use cases.
 
 The format given here for the preferences is the one necessary for adding them to a personal [`user.js`](http://kb.mozillazine.org/User.js_file) file.
 
 
-applyOnQuit.*
--------------
+applyOnQuit.locale
+------------------
+applyOnQuit.matchOS
+-------------------
 
 ```JavaScript
-user_pref("extensions.simplels.applyOnQuit.matchOS", false);
 user_pref("extensions.simplels.applyOnQuit.locale", "en-US");
+user_pref("extensions.simplels.applyOnQuit.matchOS", true);
 ```
-Both preferences don't exist by default. During the shutdown of the application their values are copied to **intl.locale.matchOS** and **general.useragent.locale**, respectively, and then they are reset.
+
+Both preferences don't exist by default. During all shutdown of the application —including restarts— the existence of each one of them is checked: in the affirmative case, the value found is copied to the related application preference ([`general.useragent.locale`](http://kb.mozillazine.org/General.useragent.locale) and [`intl.locale.matchOS`](http://kb.mozillazine.org/Intl.locale.matchOS), respectively), and then the preference is reset.
+
+The application of **applyOnQuit.locale** will set the `intl.locale.matchOS` preference to **false** too, to ensure that the new locale will not be ignored. If both preferences are set, the application of **applyOnQuit.matchOS** will overwrite the previous change.
+
+For the moment, no UI is built around these preferences.
 
 
 provider
