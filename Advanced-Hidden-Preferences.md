@@ -3,10 +3,8 @@ The following preferences aren't exposed thought the regular UI or the preferenc
 The format given here for the preferences is the one necessary for adding them to a personal [`user.js`](http://kb.mozillazine.org/User.js_file) file.
 
 
-applyOnQuit.locale
-------------------
-applyOnQuit.matchOS
--------------------
+applyOnQuit.locale & applyOnQuit.matchOS
+----------------------------------------
 
 ```JavaScript
 user_pref("extensions.simplels.applyOnQuit.locale", "en-US");
