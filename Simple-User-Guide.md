@@ -13,7 +13,7 @@ After the installation of SLS, the following elements are worth taking a look:
 
 By default, the Add-ons Manager hides the Languages pane if no language packs are found installed (The same is applied with other uncommon types of add-ons). SLS forces to the Languages pane to be always visible, as a new element is added here: the *languages top bar*.
 
-![Languages pane] (images/addons-manager-languages-pane.png)
+[![Languages pane](images/addons-manager-languages-pane.png)](images/addons-manager-languages-pane.png)
 
 *Further details in progress*
 
