@@ -1,6 +1,10 @@
-The following preferences aren't exposed thought the regular UI or the preferences window of Simple Locale Switcher (SLS from now on); they can be useful for a few specific use cases.
+The following preferences aren't exposed thought the regular UI or the preferences window of Simple Locale Switcher (SLS from now on); they can be useful for a few specific use cases:
 
-The format given here for the preferences is the one necessary for adding them to a personal [`user.js`](http://kb.mozillazine.org/User.js_file) file.
+* [extensions.simplels.applyOnQuit.locale](#applyonquitlocale--applyonquitmatchos)
+* [extensions.simplels.applyOnQuit.matchOS](#applyonquitlocale--applyonquitmatchos)
+* [extensions.simplels.provider](#provider)
+
+The code snippet given for each preference is the one necessary for adding them to a personal [`user.js`](http://kb.mozillazine.org/User.js_file) file.
 
 
 applyOnQuit.locale & applyOnQuit.matchOS
