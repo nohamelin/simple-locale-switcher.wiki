@@ -42,14 +42,15 @@ By default, the Add-ons Manager hides the Languages pane if no language packs ar
 
 The Languages toolbar button provides fast access to most of the supported actions. It isn't added by default to any toolbar, so you have [to drag it from the toolbar palette] (https://support.mozilla.org/kb/customize-firefox-controls-buttons-and-toolbars) to make it accesible.
 
-Clicking the button displays of a popup menu:
+Clicking the button displays a popup menu:
+
 ![Languages toolbar button] (images/toolbar-button-australis.png)
 
 * The *Manage Languages…* command will take you to the Languages pane of the Add-ons Manager previously commented.
 * The *Get More Language Packs…* command opens a new tab with a webpage from where compatible language packs can be downloaded and installed. *Further details in progress*
-* The *Restart After to Switch Language* item works as a checkbox: having it enabled when any language entry from the next group is picked up **will restart the whole application**; there isn't confirmation dialog. After the restart, your windows and tabs from the previous session will be restored (excepting those using [private browsing](https://support.mozilla.org/kb/private-browsing-use-firefox-without-history)), and some data can be lost anyway (e.g. text in web forms), so be cautious with it.
+* The *Restart After to Switch Language* item works as a checkbox: having it enabled when any language entry from the next group is picked up **will restart the whole application**. There isn't confirmation dialog; after the restart, your windows and tabs from the previous session will be restored (excepting those using [private browsing](https://support.mozilla.org/kb/private-browsing-use-firefox-without-history)). Some data can be lost anyway (e.g. text in web forms), so be cautious with it.
 
-  Use this option to ensure that a new selected language is applied to all current windows. Also note that it applies only to language switching via the button, not other ways.
+  Use this option to ensure that a new selected language is applied to all current windows. And note that it applies only to language switching via the button, not other ways.
 
 *Further details in progress*
 
