@@ -53,10 +53,11 @@ Clicking the button displays a popup menu:
 
 * The group consisting of the *Match the System Language* command and the following languages behaves as a radiogroup, i.e. one and only one of these entries can be checked at a time:
   * If *Match the System Language* is checked, the preferred language will be the same as the system language from your operative system.
-  * Otherwise, a checked language remarks himself as the preferred language for the user interface (i.e. the language tag stored in the `general.useragent.locale` preference). In some cases it could be unavailable (e.g. just after the removal of the language pack providing it), appearing it then as a disabled item.
+  * Otherwise, a checked language remarks itself as the preferred language for the user interface (i.e. the language tag stored in the `general.useragent.locale` preference). In some cases it could be unavailable (e.g. just after the removal of the language pack providing it), appearing it then as a disabled item.
 
   In any case, one language entry will be always highlighted with bold text too: the language effectively used to build the user interface of the current window.
 
+  The rest of the listed languages are all those others available for the application. For the moment, it isn't possible to add arbitrary entries to the list, although the [`provider` hidden preference] (Advanced Hidden Preferences#provider) offers an interesting alternative for some cases.
 
 
 ### The SLS Preferences Window ###
