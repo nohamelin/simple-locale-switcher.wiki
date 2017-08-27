@@ -39,11 +39,11 @@ By default, the Add-ons Manager hides the Languages pane if no language packs ar
 
 ### The new Languages Toolbar Button ###
 
-The Languages toolbar button provides a fast access to most of the provided actions. It isn't added by default to any toolbar, so you have [to move it from] (https://support.mozilla.org/kb/customize-firefox-controls-buttons-and-toolbars) [the toolbar palette] (https://support.mozilla.org/kb/how-customize-toolbars) to have it accesible.
+The Languages toolbar button provides a fast access to most of the provided actions. It isn't added by default to any toolbar, so you have [to move it from](https://support.mozilla.org/kb/customize-firefox-controls-buttons-and-toolbars) [the toolbar palette](https://support.mozilla.org/kb/how-customize-toolbars) to have it accesible.
 
 Clicking the button displays a popup menu:
 
-![Languages toolbar button] (images/toolbar-button-australis.png)
+![Languages toolbar button](images/toolbar-button-australis.png)
 
 * The *Manage Languages…* command will take you to the Languages pane of the Add-ons Manager previously commented.
 * The *Get More Language Packs…* command opens a new tab with a webpage from where compatible language packs can be downloaded and installed. *Further details in progress*
@@ -64,9 +64,9 @@ Clicking the button displays a popup menu:
 
 The Preferences/Options window can be accessed from the details view of SLS in the Add-ons Manager:
 
-![Preferences Window] (images/preferences-window.png)
+![Preferences Window](images/preferences-window.png)
 
 *Further details in progress*
 
 
-No all the supported preferences of SLS are exposed here. Further information of those few "hidden" preferences can be found in the page [Advanced Hidden Preferences] (Advanced Hidden Preferences).
+No all the supported preferences of SLS are exposed here. Further information of those few "hidden" preferences can be found in the page [Advanced Hidden Preferences](Advanced Hidden Preferences).
