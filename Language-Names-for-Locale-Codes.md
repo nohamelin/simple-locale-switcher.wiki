@@ -1,6 +1,6 @@
-To facilitate the downloading of language packs from the [Mozilla File Servers] (https://archive.mozilla.org/pub/), where language packs are identified only by their [locale code] (https://wiki.mozilla.org/L10n:Locale_Codes), the following table lists the respective language names:
+To facilitate the download of language packs from the [Mozilla File Servers](https://archive.mozilla.org/pub/), where language packs are identified only by their [locale code](https://wiki.mozilla.org/L10n:Locale_Codes), the following table lists the respective language names:
 
-| Locale Code | Language Name (English) | Language Name (Native) |
+| Locale Code | Name (English) | Name (Native) |
 | --- | --- | --- |
 | ach | Acholi | Acholi |
 | af | Afrikaans | Afrikaans |
