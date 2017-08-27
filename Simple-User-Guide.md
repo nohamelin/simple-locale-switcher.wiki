@@ -57,8 +57,7 @@ Clicking the button displays a popup menu:
 
   In any case, one language entry will be always highlighted with bold text too: the language effectively used to build the user interface of the current window.
 
-  The rest of the listed languages are all those others available for the application. For the moment, it isn't possible to add arbitrary entries to the list, although the [`provider` hidden preference] (Advanced Hidden Preferences#provider) offers an interesting alternative for some cases.
-
+  The rest of the listed languages are all those others available for the application. For the moment, it isn't possible to add arbitrary entries to the list, although the [[provider hidden preference|Advanced Hidden Preferences#provider]] offers an interesting alternative for some cases.
 
 ### The SLS Preferences Window ###
 
@@ -69,4 +68,4 @@ The Preferences/Options window can be accessed from the details view of SLS in t
 *Further details in progress*
 
 
-No all the supported preferences of SLS are exposed here. Further information of those few "hidden" preferences can be found in the page [Advanced Hidden Preferences](Advanced Hidden Preferences).
+No all the supported preferences of SLS are exposed here. Further information of those few "hidden" preferences can be found in the page [[Advanced Hidden Preferences]].
