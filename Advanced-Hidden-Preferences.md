@@ -30,7 +30,7 @@ user_pref("extensions.simplels.provider", "global");
 ```
 The name of the internal package from which the list of available locales is obtained. This value can be changed to any other chrome package [registered as a locale provider](https://developer.mozilla.org/docs/Chrome_Registration) via a manifest file. For example, the value **simplels** lets you to switch between all the languages to which SLS is translated:
 
-![Having a custom provider] (images/toolbar-button-custom-provider.png)
+![Having a custom provider](images/toolbar-button-custom-provider.png)
 
 Packages unknown for the application, or packages without locales associated to them will be ignored.
 
