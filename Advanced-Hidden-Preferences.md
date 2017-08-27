@@ -15,11 +15,11 @@ user_pref("extensions.simplels.applyOnQuit.locale", "en-US");
 user_pref("extensions.simplels.applyOnQuit.matchOS", true);
 ```
 
-Both preferences don't exist by default. During all shutdown of the application —including restarts— the existence of each one of them is checked: in the affirmative case, the value found is copied to the related application preference ([`general.useragent.locale`](http://kb.mozillazine.org/General.useragent.locale) and [`intl.locale.matchOS`](http://kb.mozillazine.org/Intl.locale.matchOS), respectively), and then the preference is reset.
+Both preferences don't exist by default. During all shutdown of the application —including restarts— the existence of each one of them is checked: in the affirmative case, the value found is copied to the related application preference ([`general.useragent.locale`](http://kb.mozillazine.org/General.useragent.locale) and [`intl.locale.matchOS`](http://kb.mozillazine.org/Intl.locale.matchOS), respectively), and then the former preference is reset.
 
 The application of **applyOnQuit.locale** will set the `intl.locale.matchOS` preference to **false** too, to ensure that the new locale will not be ignored. If both preferences are set, the application of **applyOnQuit.matchOS** will overwrite the previous change.
 
-For the moment, no UI is built around these preferences.
+SLS doesn't show any visual clue about the setting of these preferences.
 
 
 provider
@@ -34,6 +34,6 @@ The name of the internal package from which the list of available locales is obt
 
 Packages unknown for the application, or packages without locales associated to them will be ignored.
 
-Note that the *User Interface Language* window always will pick up the list of available locales from the default global provider, leaving, for the moment, only to the toolbar button respecting it.
+Note that the *User Interface Language* window always will pick up the list of available locales from the default global provider, leaving only to the toolbar button respecting it.
 
 Changes to this preference are detected and applied immediately.
